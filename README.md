@@ -7,15 +7,15 @@ Le script affiche les dimensions, les types, les valeurs manquantes et les 5 pre
 
 ## Installation
 ```bash
-git clone <URL_DU_REPOSITORY>
+git clone https://github.com/2SMT-ai/teranga-onboarding.git
 cd teranga-onboarding
 python3 -m venv .venv
 source .venv/bin/activate
-pip install pandas pytest ruff python-dotenv
+pip install -r requirements.txt
 ```
 
 ## Exécution
-Télécharger le dataset Iris dans `data/iris.csv`, puis lancer :
+Pour lancer :
 ```bash
 python src/hello_data.py data/iris.csv
 ```
